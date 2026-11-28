@@ -1062,6 +1062,7 @@ function showServiceDetail(data, serviceIndex) {
   }).join("");
   detail.classList.add("is-visible");
   detail.setAttribute("aria-hidden", "false");
+  if (window.ScrollTrigger) ScrollTrigger.refresh();
   if (window.gsap) {
     gsap.fromTo("#serviceDetail .service-detail-top, #serviceDetail .service-detail-intro, #serviceDetail .detail-item", { y: 24, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .65, ease: "power3.out", stagger: .06 });
   }
@@ -1092,8 +1093,7 @@ function showServiceDetail(data, serviceIndex) {
     });
   }
 
-  window.setTimeout(() => detail.scrollIntoView({ behavior: "smooth", block: "start" }), 80);
-  if (window.ScrollTrigger) window.setTimeout(() => ScrollTrigger.refresh(), 500);
+  window.setTimeout(() => detail.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
 }
 
 function bindServiceCards(data) {
