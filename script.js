@@ -127,24 +127,33 @@ const residentialSubReferences = {
   },
 
   // 03 / Modular Kitchen Design
-  "L-Shaped Kitchen": [
-    { title: "High-Gloss Acrylic Dual-Tone Cabinets", tag: "Acrylic Finish", image: "assets/service-images/residential/033-high-gloss-acrylic-dual-tone-cabinets.jpg" },
-    { title: "Seamless Quartz Countertop & Undermount Sink", tag: "Quartz Counter", image: "assets/service-images/residential/034-seamless-quartz-countertop-undermount-sink.jpg" },
-    { title: "Corner Carousel Magic Pull-out System", tag: "Magic Corner", image: "assets/service-images/residential/035-corner-carousel-magic-pull-out-system.jpg" },
-    { title: "Under-Cabinet Warm LED Task Profiles", tag: "Task Light", image: "assets/service-images/residential/036-under-cabinet-warm-led-task-profiles.jpg" }
-  ],
-  "U-Shaped Kitchen": [
-    { title: "Full-Surround High-Capacity Storage Layout", tag: "Surround Layout", image: "assets/service-images/residential/037-full-surround-high-capacity-storage-layout.jpg" },
-    { title: "Integrated Breakfast Counter with Bar Stools", tag: "Breakfast Bar", image: "assets/service-images/residential/038-integrated-breakfast-counter-with-bar-stools.jpg" },
-    { title: "Built-in Microwave & Oven Tall Units", tag: "Tall Appliance Unit", image: "assets/service-images/residential/039-built-in-microwave-oven-tall-units.jpg" },
-    { title: "Soft-Close Tandem Drawer Organization", tag: "Tandem Drawers", image: "assets/service-images/residential/040-soft-close-tandem-drawer-organization.jpg" }
-  ],
-  "Parallel Kitchen": [
-    { title: "Ergonomic Golden Work Triangle Layout", tag: "Work Triangle", image: "assets/service-images/residential/041-ergonomic-golden-work-triangle-layout.jpg" },
-    { title: "Handleless Gola Profile Matt Shutters", tag: "Gola Profile", image: "assets/service-images/residential/042-handleless-gola-profile-matt-shutters.jpg" },
-    { title: "Heavy-Duty Stainless Steel Pull-outs", tag: "Spice Pull-outs", image: "assets/service-images/residential/043-heavy-duty-stainless-steel-pull-outs.jpg" },
-    { title: "Durable Black Granite & Slim Chimney", tag: "Granite & Hood", image: "assets/service-images/residential/044-durable-black-granite-slim-chimney.jpg" }
-  ],
+  "L-Shaped Kitchen": {
+    cover: "assets/service-images/residential/033-cover-l-shaped-kitchen.jpg",
+    refs: [
+      { title: "High-Gloss Acrylic Dual-Tone Cabinets", tag: "Acrylic Finish", image: "assets/service-images/residential/033a-l-shaped-kitchen.jpg" },
+      { title: "Seamless Quartz Countertop & Undermount Sink", tag: "Quartz Counter", image: "assets/service-images/residential/034-seamless-quartz-countertop-undermount-sink.jpg" },
+      { title: "Corner Carousel Magic Pull-out System", tag: "Magic Corner", image: "assets/service-images/residential/035-corner-carousel-magic-pull-out-system.jpg" },
+      { title: "Under-Cabinet Warm LED Task Profiles", tag: "Task Light", image: "assets/service-images/residential/036-under-cabinet-warm-led-task-profiles.jpg" }
+    ]
+  },
+  "U-Shaped Kitchen": {
+    cover: "assets/service-images/residential/037-cover-u-shaped-kitchen.jpg",
+    refs: [
+      { title: "Full-Surround High-Capacity Storage Layout", tag: "Surround Layout", image: "assets/service-images/residential/037-full-surround-high-capacity-storage-layout.jpg" },
+      { title: "Integrated Breakfast Counter with Bar Stools", tag: "Breakfast Bar", image: "assets/service-images/residential/038-integrated-breakfast-counter-with-bar-stools.jpg" },
+      { title: "Built-in Microwave & Oven Tall Units", tag: "Tall Appliance Unit", image: "assets/service-images/residential/039-built-in-microwave-oven-tall-units.jpg" },
+      { title: "Soft-Close Tandem Drawer Organization", tag: "Tandem Drawers", image: "assets/service-images/residential/040-soft-close-tandem-drawer-organization.jpg" }
+    ]
+  },
+  "Parallel Kitchen": {
+    cover: "assets/service-images/residential/041-cover-parallel-shaped-kitchen.jpg",
+    refs: [
+      { title: "Ergonomic Golden Work Triangle Layout", tag: "Work Triangle", image: "assets/service-images/residential/041-ergonomic-golden-work-triangle-layout.jpg" },
+      { title: "Handleless Gola Profile Matt Shutters", tag: "Gola Profile", image: "assets/service-images/residential/042-handleless-gola-profile-matt-shutters.jpg" },
+      { title: "Heavy-Duty Stainless Steel Pull-outs", tag: "Spice Pull-outs", image: "assets/service-images/residential/043-heavy-duty-stainless-steel-pull-outs.jpg" },
+      { title: "Durable Black Granite & Slim Chimney", tag: "Granite & Hood", image: "assets/service-images/residential/044-durable-black-granite-slim-chimney.jpg" }
+    ]
+  },
 
   // 04 / Wardrobe & Bed Interiors
   "Sliding Door Wardrobe": [
