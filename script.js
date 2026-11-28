@@ -156,36 +156,42 @@ const residentialSubReferences = {
   },
 
   // 04 / Wardrobe & Bed Interiors
-  "Sliding Door Wardrobe": [
-    { title: "Tinted Glass & Black Aluminium Frame", tag: "Glass Shutters", image: "assets/service-images/residential/045-sliding-door-wardrobe.jpg" },
-    { title: "Lacquered Glass Shutter with Sensor LEDs", tag: "Sensor Lighting", image: "assets/service-images/residential/046-lacquered-glass-shutters-sensor-led.jpg" },
-    { title: "Heavy-Duty Soft-Close Double Track System", tag: "Double Track", image: "assets/service-images/residential/047-soft-close-sliding-mechanism-double-track.jpg" },
-    { title: "Internal Velvet-Lined Jewelry & Watch Trays", tag: "Organizer Drawers", image: "assets/service-images/residential/048-velvet-lined-jewellery-watch-trays.webp" }
-  ],
-  "Walk-in Wardrobe": [
-    { title: "Open Boutique Display Wardrobe System", tag: "Boutique Display", image: "assets/service-images/residential/049-walk-in-wardrobe.jpg" },
-    { title: "Center Island Dressing Vanity & Deep Drawers", tag: "Island Vanity", image: "assets/service-images/residential/050-center-island-dressing-vanity-deep-drawers.jpg" },
-    { title: "Full-Length Ring Light Dressing Mirror", tag: "Dressing Mirror", image: "assets/service-images/residential/051-full-length-ring-light-dressing-mirror.jpg" },
-    { title: "Illuminated Handbag & Shoe Display Shelves", tag: "Shoe & Bag Display", image: "assets/service-images/residential/052-illuminated-handbag-shoe-display-shelves.jpg" }
-  ],
-  "Upholstered Bed Design": [
-    { title: "Full-Wall Fluted Velvet Headboard Paneling", tag: "Fluted Velvet", image: "assets/service-images/residential/053-full-wall-fluted-velvet-headboard-paneling.jpg" },
-    { title: "Curved Bouclé Fabric Bed Frame & Sconces", tag: "Bouclé Frame", image: "assets/service-images/residential/054-curved-boucle-fabric-bed-frame-sconces.jpg" },
-    { title: "Tufted Italian Leather Headboard Architecture", tag: "Tufted Leather", image: "assets/service-images/residential/055-tufted-italian-leather-headboard-architecture.jpg" },
-    { title: "Low-Platform Japanese-Inspired Fabric Bed", tag: "Platform Bed", image: "assets/service-images/residential/056-low-platform-japanese-inspired-fabric-bed.webp" }
-  ],
-  "Storage Bed Design": [
-    { title: "Hydraulic Lift-Up King Storage Compartment", tag: "Hydraulic Lift", image: "assets/service-images/residential/057-hydraulic-lift-up-king-storage-compartment.png" },
-    { title: "Side Deep Rolling Walnut Storage Drawers", tag: "Drawer Storage", image: "assets/service-images/residential/058-side-deep-rolling-walnut-storage-drawers.jpg" },
-    { title: "Headboard Concealed Charging Shelf & Niche", tag: "Headboard Niche", image: "assets/service-images/residential/059-headboard-concealed-charging-shelf-niche.jpg" },
-    { title: "Anti-Moisture Laminated Storage Boxes", tag: "Laminated Boxes", image: "assets/service-images/residential/060-anti-moisture-laminated-storage-boxes.jpg" }
-  ],
-  "Custom Carpentry & Wardrobe Work": [
-    { title: "Solid Teak & Natural Rattan Cane Doors", tag: "Cane & Teak", image: "assets/service-images/residential/061-solid-teak-natural-rattan-cane-doors.jpg" },
-    { title: "Fluted Oak Paneling with Seamless Hidden Door", tag: "Hidden Door", image: "assets/service-images/residential/062-fluted-oak-paneling-with-seamless-hidden-door.jpg" },
-    { title: "Integrated Study Desk in Wardrobe Alcove", tag: "Study Alcove", image: "assets/service-images/residential/063-integrated-study-desk-in-wardrobe-alcove.jpg" },
-    { title: "Architectural Display Bookcase & Ledges", tag: "Display Shelving", image: "assets/service-images/residential/064-architectural-display-bookcase-ledges.jpg" }
-  ],
+  "Sliding Door Wardrobe": {
+    cover: "assets/service-images/residential/045-cover-sliding-door-wardrobe.jpg",
+    refs: [
+      { title: "Tinted Glass & Black Aluminium Frame", tag: "Glass Shutters", image: "assets/service-images/residential/045-sliding-door-wardrobe.jpg" },
+      { title: "Lacquered Glass Shutter with Sensor LEDs", tag: "Sensor Lighting", image: "assets/service-images/residential/046a-sliding-door-wardrobe.jpg" },
+      { title: "Heavy-Duty Soft-Close Double Track System", tag: "Double Track", image: "assets/service-images/residential/047-soft-close-sliding-mechanism-double-track.jpg" },
+      { title: "Internal Velvet-Lined Jewelry & Watch Trays", tag: "Organizer Drawers", image: "assets/service-images/residential/048-velvet-lined-jewellery-watch-trays.webp" }
+    ]
+  },
+  "Walk-in Wardrobe": {
+    cover: "assets/service-images/residential/049-cover-walk-in-wardrobe.jpg",
+    refs: [
+      { title: "Open Boutique Display Wardrobe System", tag: "Boutique Display", image: "assets/service-images/residential/049-walk-in-wardrobe.jpg" },
+      { title: "Center Island Dressing Vanity & Deep Drawers", tag: "Island Vanity", image: "assets/service-images/residential/050-center-island-dressing-vanity-deep-drawers.jpg" },
+      { title: "Full-Length Ring Light Dressing Mirror", tag: "Dressing Mirror", image: "assets/service-images/residential/051-full-length-ring-light-dressing-mirror.jpg" },
+      { title: "Illuminated Handbag & Shoe Display Shelves", tag: "Shoe & Bag Display", image: "assets/service-images/residential/052-illuminated-handbag-shoe-display-shelves.jpg" }
+    ]
+  },
+  "Upholstered Bed Design": {
+    cover: "assets/service-images/residential/053-cover-upholstered-bed-design.jpg",
+    refs: [
+      { title: "Full-Wall Fluted Velvet Headboard Paneling", tag: "Fluted Velvet", image: "assets/service-images/residential/053-full-wall-fluted-velvet-headboard-paneling.jpg" },
+      { title: "Curved Bouclé Fabric Bed Frame & Sconces", tag: "Bouclé Frame", image: "assets/service-images/residential/054-curved-boucle-fabric-bed-frame-sconces.jpg" },
+      { title: "Tufted Italian Leather Headboard Architecture", tag: "Tufted Leather", image: "assets/service-images/residential/055-tufted-italian-leather-headboard-architecture.jpg" },
+      { title: "Low-Platform Japanese-Inspired Fabric Bed", tag: "Platform Bed", image: "assets/service-images/residential/056-low-platform-japanese-inspired-fabric-bed.webp" }
+    ]
+  },
+  "Storage Bed Design": {
+    cover: "assets/service-images/residential/057-cover-storage-bed-design.jpg",
+    refs: [
+      { title: "Hydraulic Lift-Up King Storage Compartment", tag: "Hydraulic Lift", image: "assets/service-images/residential/057-hydraulic-lift-up-king-storage-compartment.png" },
+      { title: "Side Deep Rolling Walnut Storage Drawers", tag: "Drawer Storage", image: "assets/service-images/residential/058-side-deep-rolling-walnut-storage-drawers.jpg" },
+      { title: "Headboard Concealed Charging Shelf & Niche", tag: "Headboard Niche", image: "assets/service-images/residential/059-headboard-concealed-charging-shelf-niche.jpg" },
+      { title: "Anti-Moisture Laminated Storage Boxes", tag: "Laminated Boxes", image: "assets/service-images/residential/060-anti-moisture-laminated-storage-boxes.jpg" }
+    ]
+  },
 
   // 05 / Luxury Villa & Bungalow Interior Design
   "Double-height living room & grand entrance foyer design": {
@@ -369,8 +375,7 @@ const experienceData = {
           "Sliding Door Wardrobe",
           "Walk-in Wardrobe",
           "Upholstered Bed Design",
-          "Storage Bed Design",
-          "Custom Carpentry & Wardrobe Work"
+          "Storage Bed Design"
         ]
       },
       {
