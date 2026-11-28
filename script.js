@@ -99,7 +99,7 @@ const residentialSubReferences = {
 
   // 02 / Types of Bathroom Interior
   "Modern Minimalist Bathroom": [
-    { title: "Frameless Glass Rain Shower Enclosure", tag: "Rain Shower", image: "assets/service-images/residential/017-frameless-glass-rain-shower-enclosure.jpg" },
+    { title: "Frameless Glass Rain Shower Enclosure", tag: "Rain Shower", image: "assets/service-images/residential/017a-modern-minimalist-bathroom.jpg" },
     { title: "Floating Oak Vanity with Matte Black Tapware", tag: "Vanity Unit", image: "assets/service-images/residential/018-floating-oak-vanity-with-matte-black-tapware.jpg" },
     { title: "Large-Format Terrazzo Wall & Floor Tiles", tag: "Terrazzo Tiles", image: "assets/service-images/residential/019-large-format-terrazzo-wall-floor-tiles.jpg" },
     { title: "Concealed Niche & Ambient LED Sconces", tag: "Niche Lighting", image: "assets/service-images/residential/020-concealed-niche-ambient-led-sconces.jpg" }
@@ -116,12 +116,15 @@ const residentialSubReferences = {
     { title: "Wall-Hung Rimless Commode & Concealed Tank", tag: "Concealed Cistern", image: "assets/service-images/residential/027-wall-hung-rimless-commode-concealed-tank.jpg" },
     { title: "Fluted Glass Partition Screen & Wood Accents", tag: "Fluted Screen", image: "assets/service-images/residential/028-fluted-glass-partition-screen-wood-accents.jpg" }
   ],
-  "Compact Bathroom": [
-    { title: "Space-Saving Floating Corner Vanity", tag: "Corner Vanity", image: "assets/service-images/residential/029-space-saving-floating-corner-vanity.webp" },
-    { title: "Sliding Glass Shower Cubicle (3x3 ft)", tag: "Sliding Cubicle", image: "assets/service-images/residential/030-sliding-glass-shower-cubicle-3x3-ft.jpg" },
-    { title: "Recessed Wall Storage Niches for Toiletries", tag: "Wall Niches", image: "assets/service-images/residential/031-recessed-wall-storage-niches-for-toiletries.jpg" },
-    { title: "Light-Reflecting Gloss White Porcelain Tiles", tag: "Gloss Tiles", image: "assets/service-images/residential/032-light-reflecting-gloss-white-porcelain-tiles.jpg" }
-  ],
+  "Compact Bathroom": {
+    cover: "assets/service-images/residential/029-cover-compact-bathroom.jpg",
+    refs: [
+      { title: "Space-Saving Floating Corner Vanity", tag: "Corner Vanity", image: "assets/service-images/residential/029-space-saving-floating-corner-vanity.webp" },
+      { title: "Sliding Glass Shower Cubicle (3x3 ft)", tag: "Sliding Cubicle", image: "assets/service-images/residential/030-sliding-glass-shower-cubicle-3x3-ft.jpg" },
+      { title: "Recessed Wall Storage Niches for Toiletries", tag: "Wall Niches", image: "assets/service-images/residential/031-recessed-wall-storage-niches-for-toiletries.jpg" },
+      { title: "Light-Reflecting Gloss White Porcelain Tiles", tag: "Gloss Tiles", image: "assets/service-images/residential/032-light-reflecting-gloss-white-porcelain-tiles.jpg" }
+    ]
+  },
 
   // 03 / Modular Kitchen Design
   "L-Shaped Kitchen": [
