@@ -267,7 +267,7 @@ const commercialSubImages = {
   "Office flooring, ceiling & lighting upgrade": "assets/service-images/commercial/C03-office-flooring-ceiling-lighting-upgrade.jpg",
   "Corporate reception, cabin & conference room makeover": "assets/service-images/commercial/C04-corporate-reception-cabin-conference-room-makeover.jpg",
   "Office washroom, pantry & civil refurbishment": "assets/service-images/commercial/C05-office-washroom-pantry-civil-refurbishment.jpg",
-  "Turnkey warm shell to furnished office fit-out": "assets/service-images/commercial/C06-turnkey-warm-shell-to-furnished-office-fit-out.jpg",
+  "Complete warm shell to furnished office fit-out": "assets/service-images/commercial/C06-turnkey-warm-shell-to-furnished-office-fit-out.jpg",
   "Complete civil, flooring & sub-floor leveling": "assets/service-images/commercial/C07-complete-civil-flooring-sub-floor-leveling.jpg",
   "Custom cabins, workstations & interior carpentry": "assets/service-images/commercial/C09-custom-cabins-workstations-interior-carpentry.jpg",
   "Fire safety, IT server room & security integration": "assets/service-images/commercial/C10-fire-safety-it-server-room-security-integration.jpg",
@@ -428,7 +428,7 @@ const experienceData = {
     name: "Commercial & Civil",
     header: "COMMERCIAL + CIVIL / 02",
     heroTitle: "Built for<br /><i>the way business moves.</i>",
-    heroDescription: "Navi Mumbai’s trusted commercial interior & Class-1 civil contractor — backed by Sneha Enterprises since 2011. Turnkey corporate offices, MEP systems, and fit-outs engineered for business performance.",
+    heroDescription: "Navi Mumbai’s trusted commercial interior & Class-1 civil contractor — backed by Sneha Enterprises since 2011. Complete corporate offices, MEP systems, and fit-outs engineered for business performance.",
     heroImage: "assets/commercial-montage-poster.jpg",
     heroVideo: "assets/commercial-montage.mp4",
     heroVideoMobile: "assets/commercial-montage-mobile.mp4",
@@ -472,7 +472,7 @@ const experienceData = {
       {
         title: "Bare Shell to Full Office Fit-Out",
         image: "assets/service-images/commercial/C08-end-to-end-mep-hvac-electrical-fit-out.jpg",
-        items: ["Turnkey warm shell to furnished office fit-out", "Complete civil, flooring & sub-floor leveling", "Custom cabins, workstations & interior carpentry", "Fire safety, IT server room & security integration"]
+        items: ["Complete warm shell to furnished office fit-out", "Complete civil, flooring & sub-floor leveling", "Custom cabins, workstations & interior carpentry", "Fire safety, IT server room & security integration"]
       },
       {
         title: "Modular Office Furniture & Workstation Setup",
@@ -516,7 +516,7 @@ const experienceData = {
     insightsCopy: "Clear, useful guidance for planning office fit-outs, civil works and technical delivery — from first survey to a workplace ready for people.",
     blogs: [
       ["Corporate Office Renovation: A Practical Planning Guide", "OFFICE RENOVATION", "Understand the right sequence for survey, space planning, demolition, civil work, interiors, MEP, furniture and handover.", "8 min read", image("photo-1497366811353-6870744d04b2")],
-      ["Bare Shell to Full Office Fit-Out: What Is Included?", "TURNKEY FIT-OUT", "A clear breakdown of the journey from warm shell to furnished office, including finishes, services, coordination and commissioning.", "9 min read", image("photo-1497366216548-37526070297c")],
+      ["Bare Shell to Full Office Fit-Out: What Is Included?", "COMPLETE FIT-OUT", "A clear breakdown of the journey from warm shell to furnished office, including finishes, services, coordination and commissioning.", "9 min read", image("photo-1497366216548-37526070297c")],
       ["Commercial MEP and HVAC Planning for Modern Workplaces", "MEP + HVAC", "Why electrical, HVAC, fresh air, plumbing, fire safety, data and server-room planning should be resolved before interiors begin.", "8 min read", image("photo-1556761175-b413da4baf72")],
       ["Glass Partitions for Offices: Frameless, Acoustic or Demountable?", "GLASS PARTITIONS", "Compare the most useful office glass partition systems for privacy, daylight, acoustics, branding and future change.", "7 min read", image("photo-1542744173-8e7e53415bb0")],
       ["Acoustic Office Design: From Meeting Rooms to Phone Booths", "WORKPLACE ACOUSTICS", "A guide to acoustic panels, ceiling baffles, soundproof cabins and planning quieter, more focused commercial interiors.", "7 min read", image("photo-1497366754035-f200968a6e72")],
@@ -1142,18 +1142,37 @@ function openMenu() {
   gsap.timeline().to(".orbit-one, .orbit-two", { scale: 1, rotation: 0, autoAlpha: 1, duration: 1.2, ease: "power3.out", stagger: .08 }).to(".menu-kicker, .menu-link, .menu-quote, .menu-footer", { y: 0, autoAlpha: 1, duration: .75, ease: "power3.out", stagger: .055 }, "-=.75");
 }
 
-function closeMenu(immediate = false) {
+function closeMenu(immediate = false, onClosed = null) {
   const overlay = $("#menuOverlay");
-  if (!overlay.classList.contains("is-open")) return;
+  if (!overlay.classList.contains("is-open")) {
+    document.body.classList.remove("is-locked");
+    if (typeof onClosed === "function") onClosed();
+    return;
+  }
   $("#menuOpen").setAttribute("aria-expanded", "false");
-  if (immediate) {
+  document.body.classList.remove("is-locked");
+  const finish = () => {
     overlay.classList.remove("is-open");
     overlay.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("is-locked");
+    if (typeof onClosed === "function") onClosed();
+  };
+  if (immediate) {
+    finish();
     return;
   }
   if (window.gsap) {
-    gsap.to(".menu-link, .menu-kicker, .menu-quote, .menu-footer", { y: -25, autoAlpha: 0, duration: .35, ease: "power2.in", stagger: .025, onComplete: () => { overlay.classList.remove("is-open"); overlay.setAttribute("aria-hidden", "true"); document.body.classList.remove("is-locked"); } });
-  } else { overlay.classList.remove("is-open"); overlay.setAttribute("aria-hidden", "true"); document.body.classList.remove("is-locked"); }
+    gsap.to(".menu-link, .menu-kicker, .menu-quote, .menu-footer", {
+      y: -25,
+      autoAlpha: 0,
+      duration: .35,
+      ease: "power2.in",
+      stagger: .025,
+      onComplete: finish
+    });
+  } else {
+    finish();
+  }
 }
 
 function openQuote(context = null) {
@@ -1322,7 +1341,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const footerSwitch = $("#footerSwitchWorld");
   if (footerSwitch) footerSwitch.addEventListener("click", switchWorld);
   $("#menuOpen").addEventListener("click", openMenu);
-  $("#menuClose").addEventListener("click", closeMenu);
+  $("#menuClose").addEventListener("click", () => closeMenu());
   $("#quoteClose").addEventListener("click", closeQuote);
   $("#articleClose").addEventListener("click", () => closeArticle());
   $("#serviceDetailClose").addEventListener("click", closeServiceDetail);
@@ -1336,7 +1355,18 @@ document.addEventListener("DOMContentLoaded", () => {
     $("#formSuccess").classList.add("is-visible");
     event.target.reset();
   });
-  $$(".menu-link").forEach(link => link.addEventListener("click", closeMenu));
+  $$(".menu-link").forEach(link => {
+    link.addEventListener("click", event => {
+      event.preventDefault();
+      const targetId = link.getAttribute("href");
+      const targetEl = targetId ? document.querySelector(targetId) : null;
+      closeMenu(false, () => {
+        if (targetEl) {
+          targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
+  });
   document.addEventListener("keydown", event => { if (event.key === "Escape") { closeMenu(); closeQuote(); closeArticle(); closeServiceDetail(); } });
   initCursor();
   initMagnetic();
