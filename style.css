@@ -268,7 +268,7 @@ h1 i, h2 i, h3 i, .world-option strong i { font-family: Georgia, serif; font-wei
 .progress-rule { width: min(260px, 30vw); height: 1px; background: #3c3c3a; }.progress-rule i { display: block; width: 20%; height: 1px; background: var(--accent); }.progress-label { margin-left: 5px; color: #66655f; }
 
 /* Click-through service detail */
-.service-detail { display: none; background: #151515; color: var(--white); }
+.service-detail { display: none; background: #151515; color: var(--white); scroll-margin-top: 100px; }
 .service-detail.is-visible { display: block; }
 .service-detail-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; }
 .service-detail-top h3 { margin: 30px 0 0; max-width: 760px; font-size: clamp(45px, 6vw, 90px); font-weight: 500; letter-spacing: -.09em; line-height: .83; }
