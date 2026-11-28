@@ -22,16 +22,16 @@ const detailImagePool = [
 ];
 const processVisuals = {
   residential: [
-    image("photo-1600607688969-a5bfcd646154"),
-    image("photo-1616486338812-3dadae4b4ace"),
-    image("photo-1600210492486-724fe5c67fb0"),
-    image("photo-1600566753190-17f0baa2a6c3")
+    "assets/process/process-01-discovery-meeting.jpg",
+    "assets/process/process-02-design-presentation.jpg",
+    "assets/process/process-03-site-visit.jpg",
+    "assets/process/process-04-handover.jpg"
   ],
   commercial: [
-    image("photo-1497366216548-37526070297c"),
-    image("photo-1542744173-8e7e53415bb0"),
-    image("photo-1556761175-b413da4baf72"),
-    image("photo-1497366754035-f200968a6e72")
+    "assets/process/process-01-discovery-meeting.jpg",
+    "assets/process/process-02-design-presentation.jpg",
+    "assets/process/process-03-site-visit.jpg",
+    "assets/process/process-04-handover.jpg"
   ]
 };
 const googleProfile = {
