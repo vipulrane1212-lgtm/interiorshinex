@@ -385,7 +385,7 @@ const experienceData = {
       },
       {
         title: "Flat & Apartment Renovation Services",
-        image: "assets/service-images/residential/088-acoustic-drop-gypsum-board-ceiling-details.jpg",
+        image: "assets/service-images/residential/088-card-flat-apartment-renovation-services.jpg",
         items: [
           "False Ceiling & POP Work",
           "Civil & Masonry Work",
