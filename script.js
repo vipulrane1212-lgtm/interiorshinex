@@ -314,8 +314,8 @@ const experienceData = {
     comparisons: [
       {
         name: "A home with a new rhythm",
-        beforeImage: "https://vipulrane1212-lgtm.github.io/shinex-interior/images/transformations/seawoods_before.jpg",
-        afterImage: "https://vipulrane1212-lgtm.github.io/shinex-interior/images/transformations/seawoods_after.jpg"
+        beforeImage: "assets/transformations/res-living-before.jpg",
+        afterImage: "assets/transformations/res-living-after.jpg"
       },
       {
         name: "Modular L-shaped kitchen transformation",
@@ -439,8 +439,8 @@ const experienceData = {
     comparisons: [
       {
         name: "From bare shell to business ready",
-        beforeImage: "https://vipulrane1212-lgtm.github.io/shinex-interior/images/transformations/commercial_office_before.jpg",
-        afterImage: "https://vipulrane1212-lgtm.github.io/shinex-interior/images/transformations/commercial_office_after.jpg"
+        beforeImage: "assets/transformations/com-office-before.jpg",
+        afterImage: "assets/transformations/com-office-after.jpg"
       },
       {
         name: "Executive boardroom & acoustic glass cabins",
