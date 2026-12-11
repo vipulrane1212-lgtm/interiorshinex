@@ -332,11 +332,11 @@ const experienceData = {
     closingTitle: "Your space<br />starts <i>now.</i>",
     catalogCopy: "Stone, timber, light and lived-in softness — a quiet material language, tailored to the way your home should feel.",
     catalog: [
-      ["Warm timber", "Oak / tactile grain", image("photo-1616486338812-3dadae4b4ace")],
-      ["Honest stone", "Travertine / natural variation", image("photo-1600607688969-a5bfcd646154")],
-      ["Soft light", "Layered / ambient", image("photo-1600210492486-724fe5c67fb0")],
-      ["Quiet hardware", "Brushed metal / patina", image("photo-1586023492125-27b2c045efd7")],
-      ["Lived-in colour", "Chalk / earth / shadow", image("photo-1600566753190-17f0baa2a6c3")]
+      ["Warm timber", "Oak / tactile grain", "assets/tactile-warm-timber.jpg"],
+      ["Honest stone", "Travertine / natural variation", "assets/tactile-honest-stone.jpg"],
+      ["Soft light", "Layered / ambient", "assets/tactile-soft-light.jpg"],
+      ["Baked clay", "Terracotta / hand-laid", "assets/tactile-baked-clay.jpg"],
+      ["Lived-in colour", "Chalk / earth / shadow", "assets/tactile-lived-in-colour.jpg"]
     ],
     services: [
       {
