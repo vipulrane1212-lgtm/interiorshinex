@@ -1196,6 +1196,18 @@ function openQuote(context = null) {
   }
 
   const overlay = $("#quoteOverlay");
+  const formWrap = $("#quoteFormWrap");
+  const outro = $("#quoteOutro");
+  if (formWrap) {
+    formWrap.style.display = "";
+    formWrap.style.opacity = "";
+    formWrap.style.visibility = "";
+    formWrap.style.transform = "";
+  }
+  if (outro) {
+    outro.classList.remove("is-visible");
+    outro.setAttribute("aria-hidden", "true");
+  }
   overlay.classList.add("is-open");
   overlay.setAttribute("aria-hidden", "false");
   document.body.classList.add("is-locked");
@@ -1259,14 +1271,73 @@ function captureWebsiteLead(form) {
       }).catch(() => {});
     }
   } catch (e) {}
+  return lead;
+}
+
+function showQuoteOutro(lead) {
+  const formWrap = $("#quoteFormWrap");
+  const outro = $("#quoteOutro");
+  const refLabel = $("#outroRefLabel");
+  const titleEl = $("#outroTitle");
+  const waBtn = $("#outroWhatsappBtn");
+  const panel = $(".quote-panel");
+  if (!outro) return;
+
+  const firstName = lead && lead.name ? lead.name.trim().split(/\s+/)[0] : "";
+  if (refLabel) refLabel.textContent = lead && lead.id ? `Brief received / ${lead.id}` : "Brief received";
+  if (titleEl) {
+    const safeName = firstName.replace(/[<>&"']/g, "");
+    titleEl.innerHTML = safeName
+      ? `Thank you, ${safeName}.<br /><i>We’ll connect soon.</i>`
+      : `Thank you.<br /><i>We’ll connect soon.</i>`;
+  }
+  if (waBtn) {
+    const msgParts = ["Hi ShineX, I just submitted an enquiry"];
+    if (lead && lead.name) msgParts.push(`(${lead.name})`);
+    if (lead && lead.id) msgParts.push(`Ref: ${lead.id}`);
+    waBtn.href = `https://wa.me/918080390661?text=${encodeURIComponent(msgParts.join(" ") + ".")}`;
+  }
+
+  const reveal = () => {
+    if (formWrap) formWrap.style.display = "none";
+    if (panel) panel.scrollTop = 0;
+    outro.classList.remove("is-visible");
+    void outro.offsetWidth;
+    outro.classList.add("is-visible");
+    outro.setAttribute("aria-hidden", "false");
+
+    if (window.gsap) {
+      gsap.set(".outro-card, .outro-ambient, .outro-orbit", { clearProps: "opacity,visibility,transform" });
+      gsap.fromTo(".outro-ambient", { scale: .6, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 1, ease: "power3.out" });
+      gsap.fromTo(".outro-icon-wrap", { scale: .7, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: .65, ease: "back.out(1.6)" });
+      gsap.fromTo(".outro-kicker, .outro-title, .outro-copy, .outro-steps, .outro-actions", { y: 26, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .7, ease: "power3.out", stagger: .09, delay: .18 });
+    }
+  };
+
+  if (window.gsap && formWrap) {
+    gsap.to(formWrap, { y: -24, autoAlpha: 0, duration: .32, ease: "power2.in", onComplete: reveal });
+  } else {
+    reveal();
+  }
 }
 
 function closeQuote() {
   const overlay = $("#quoteOverlay");
   if (!overlay.classList.contains("is-open")) return;
-  if (window.gsap) gsap.to(".quote-form-wrap > div, .quote-form label, .quote-form .solid-button, .quote-form .quote-whatsapp-btn", { y: -18, autoAlpha: 0, duration: .3, stagger: .02, onComplete: finish });
+  const outro = $("#quoteOutro");
+  const isOutroVisible = outro && outro.classList.contains("is-visible");
+  const target = isOutroVisible ? ".outro-card, .outro-ambient, .outro-orbit" : ".quote-form-wrap > div, .quote-form label, .quote-form .solid-button, .quote-form .quote-whatsapp-btn";
+  if (window.gsap) gsap.to(target, { y: -18, autoAlpha: 0, duration: .28, stagger: .02, onComplete: finish });
   else finish();
-  function finish() { overlay.classList.remove("is-open"); overlay.setAttribute("aria-hidden", "true"); document.body.classList.remove("is-locked"); }
+  function finish() {
+    overlay.classList.remove("is-open");
+    overlay.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("is-locked");
+    if (outro) {
+      outro.classList.remove("is-visible");
+      outro.setAttribute("aria-hidden", "true");
+    }
+  }
 }
 
 function initMotion() {
@@ -1343,6 +1414,8 @@ document.addEventListener("DOMContentLoaded", () => {
   $("#menuOpen").addEventListener("click", openMenu);
   $("#menuClose").addEventListener("click", () => closeMenu());
   $("#quoteClose").addEventListener("click", closeQuote);
+  const outroDoneBtn = $("#outroDoneBtn");
+  if (outroDoneBtn) outroDoneBtn.addEventListener("click", closeQuote);
   $("#articleClose").addEventListener("click", () => closeArticle());
   $("#serviceDetailClose").addEventListener("click", closeServiceDetail);
   const refCloseBtn = $("#referencesCloseBtn");
@@ -1351,9 +1424,9 @@ document.addEventListener("DOMContentLoaded", () => {
   $(".comparison-range").addEventListener("input", event => updateComparison(event.target.value));
   $("#quoteForm").addEventListener("submit", event => {
     event.preventDefault();
-    captureWebsiteLead(event.target);
-    $("#formSuccess").classList.add("is-visible");
+    const lead = captureWebsiteLead(event.target);
     event.target.reset();
+    showQuoteOutro(lead);
   });
   $$(".menu-link").forEach(link => {
     link.addEventListener("click", event => {

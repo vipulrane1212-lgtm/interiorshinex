@@ -819,6 +819,193 @@ h1 i, h2 i, h3 i, .world-option strong i { font-family: Georgia, serif; font-wei
 .quote-whatsapp-btn:hover { background: #25d366; border-color: #25d366; color: #052e16; transform: translateY(-2px); box-shadow: 0 12px 30px rgba(37, 211, 102, .32); }
 .form-success { display: none; margin: 0; color: var(--accent); font: 700 12px var(--mono); text-transform: uppercase; }
 .form-success.is-visible { display: block; }
+
+/* Quote form submission outro */
+.quote-outro {
+  position: relative;
+  display: none;
+  min-height: 100%;
+  align-items: center;
+  justify-content: center;
+  padding: 110px 6vw 70px;
+  overflow: hidden;
+}
+.quote-outro.is-visible { display: flex; }
+.outro-ambient {
+  position: absolute;
+  width: min(720px, 95vw);
+  height: min(720px, 95vw);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(217, 255, 80, .14) 0%, rgba(217, 255, 80, .04) 40%, transparent 72%);
+  pointer-events: none;
+  filter: blur(8px);
+}
+.outro-orbit {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(217, 255, 80, .10);
+  pointer-events: none;
+}
+.outro-orbit--one { width: 420px; height: 420px; animation: outroSpin 28s linear infinite; border-style: dashed; opacity: .55; }
+.outro-orbit--two { width: 640px; height: 640px; border-color: rgba(255, 255, 255, .05); animation: outroSpin 42s linear infinite reverse; }
+.outro-card {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.outro-icon-wrap {
+  position: relative;
+  width: 92px;
+  height: 92px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 30px;
+  color: var(--accent);
+}
+.outro-pulse {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px solid rgba(217, 255, 80, .55);
+  opacity: 0;
+  animation: outroRipple 2.8s cubic-bezier(.16, 1, .3, 1) infinite;
+}
+.outro-pulse--delay { animation-delay: 1.4s; }
+.outro-check-svg {
+  width: 92px;
+  height: 92px;
+  display: block;
+  filter: drop-shadow(0 0 22px rgba(217, 255, 80, .32));
+}
+.outro-check-ring {
+  stroke-dasharray: 252;
+  stroke-dashoffset: 252;
+  transform-origin: center;
+  transform: rotate(-90deg);
+}
+.outro-check-mark {
+  stroke-dasharray: 56;
+  stroke-dashoffset: 56;
+}
+.quote-outro.is-visible .outro-check-ring {
+  animation: outroDraw .75s cubic-bezier(.22, 1, .36, 1) .12s forwards;
+}
+.quote-outro.is-visible .outro-check-mark {
+  animation: outroDraw .55s cubic-bezier(.22, 1, .36, 1) .55s forwards;
+}
+.outro-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 20px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(217, 255, 80, .35);
+  background: rgba(217, 255, 80, .08);
+  color: var(--accent);
+  font: 700 10.5px var(--mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.outro-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 12px var(--accent);
+}
+.outro-title {
+  margin: 0 0 20px;
+  font-size: clamp(44px, 6.2vw, 84px);
+  font-weight: 600;
+  line-height: .88;
+  letter-spacing: -.075em;
+  color: #ffffff;
+}
+.outro-title i {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  color: #f3d5be;
+  letter-spacing: -.05em;
+}
+.outro-copy {
+  max-width: 470px;
+  margin: 0 0 34px;
+  color: #d7d5cd;
+  font-size: 15.5px;
+  font-weight: 500;
+  line-height: 1.65;
+}
+.outro-steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 0 38px;
+  padding: 14px 20px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .04);
+  border: 1px solid rgba(255, 255, 255, .10);
+  backdrop-filter: blur(8px);
+}
+.outro-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #8f8e88;
+  font: 600 9.5px var(--mono);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.outro-step b {
+  color: #6b6a65;
+  font-weight: 700;
+}
+.outro-step.is-done {
+  color: #f5f4ef;
+}
+.outro-step.is-done b {
+  color: var(--accent);
+}
+.outro-step-line {
+  flex: 1;
+  min-width: 18px;
+  height: 1px;
+  background: rgba(255, 255, 255, .16);
+}
+.outro-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.outro-done-btn {
+  margin-top: 0;
+  min-width: 205px;
+  justify-content: center;
+}
+.outro-wa-btn {
+  padding: 14px 22px;
+}
+@keyframes outroDraw {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes outroRipple {
+  0% { transform: scale(.92); opacity: .7; }
+  100% { transform: scale(1.65); opacity: 0; }
+}
+@keyframes outroSpin {
+  to { transform: rotate(360deg); }
+}
 .whatsapp-dock { position: fixed; right: 20px; top: 50%; transform: translateY(-50%); z-index: 35; }
 .whatsapp-button { display: flex; align-items: center; gap: 11px; padding: 11px 18px 11px 12px; border: 1.5px solid rgba(217, 255, 80, .58); border-radius: 999px; color: #f5f4ef; background: rgba(10, 10, 10, .92); font: 10.5px var(--mono); font-weight: 700; letter-spacing: .07em; text-transform: uppercase; backdrop-filter: blur(14px); box-shadow: 0 16px 40px rgba(0, 0, 0, .72), 0 0 22px rgba(217, 255, 80, .14); transition: background .3s var(--ease), color .3s var(--ease), border-color .3s, box-shadow .3s; }.whatsapp-icon { display: grid; place-items: center; width: 30px; height: 30px; }.whatsapp-icon img { width: 30px; height: 30px; display: block; }.whatsapp-button:hover { color: var(--ink); background: var(--accent); border-color: var(--accent); box-shadow: 0 18px 44px rgba(217, 255, 80, .36); }
 .marquee-group { padding-right: 12px; }
@@ -860,6 +1047,13 @@ h1 i, h2 i, h3 i, .world-option strong i { font-family: Georgia, serif; font-wei
   .faq-section { padding-bottom: 90px; }.faq-layout { padding-bottom: 0; }.faq-list { margin-top: 60px; }.faq-question { font-size: 15px; font-weight: 800; padding: 20px 0; }.faq-item.is-open .faq-answer { height: auto; }
   .closing-cta { min-height: 580px; padding: 70px 8vw; }.closing-content h3 { font-size: 68px; }.site-footer { padding: 54px 6vw 32px; }.footer-grid { grid-template-columns: 1fr; gap: 36px; padding-bottom: 36px; }.footer-bottom { flex-direction: column; align-items: flex-start; gap: 8px; }
   .mega-menu { padding-left: 10vw; }.menu-link { font-size: 50px; }.quote-form-wrap { display: block; padding: 110px 8vw 60px; }.quote-form-wrap h3 { font-size: 65px; }.quote-form { margin-top: 65px; }.quote-panel-top { padding: 20px 5vw; }
+  .quote-outro { padding: 100px 6vw 50px; }
+  .outro-orbit--one { width: 290px; height: 290px; }
+  .outro-orbit--two { width: 420px; height: 420px; }
+  .outro-steps { flex-wrap: wrap; border-radius: 18px; gap: 10px 14px; padding: 14px 16px; }
+  .outro-step-line { display: none; }
+  .outro-actions { flex-direction: column; width: 100%; max-width: 300px; }
+  .outro-done-btn, .outro-wa-btn { width: 100%; justify-content: center; }
 }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; } }
