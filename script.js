@@ -30,7 +30,7 @@ const processVisuals = {
   commercial: [
     "assets/process/commercial-01-site-intelligence.jpg",
     "assets/process/commercial-02-design-scope.jpg",
-    "assets/process/commercial-03-build-coordinate.jpg",
+    "assets/process/commercial-03-build-coordinate.jpg?v=2",
     "assets/process/commercial-04-test-handover.jpg"
   ]
 };
