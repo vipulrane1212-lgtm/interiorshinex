@@ -1108,7 +1108,16 @@ h1 i, h2 i, h3 i, .world-option strong i { font-family: Georgia, serif; font-wei
   .process-header, .catalog-heading, .faq-layout { display: block; padding: 45px 0 55px; }
   .intro-copy, .process-header p, .catalog-heading p { max-width: 100%; margin-top: 32px; }
   .manifesto { gap: 10px; }.manifesto span { font-size: 8px; }.manifesto span:nth-child(2) { text-align: left; }.manifesto span:last-child { text-align: right; }
-  .services-stage { padding: 75px 0 70px; }.services-head { display: block; padding: 0 5vw 42px; }.services-note { margin: 35px 0 0; }.services-track { padding: 6px 5vw 14px; gap: 10px; }.service-card { width: 82vw; height: 500px; padding: 20px; border-radius: 14px; }.service-card-bottom h4 { font-size: 35px; }.services-progress { padding: 27px 5vw 0; }.progress-label { display: none; }
+  .services-stage { min-height: 100svh; padding: 72px 0 18px; display: flex; flex-direction: column; justify-content: center; }
+  .services-head { display: block; padding: 0 5vw 16px; }
+  .services-head h3 { margin-top: 10px; font-size: clamp(38px, 10vw, 48px); }
+  .services-note { margin: 12px 0 0; font-size: 13px; line-height: 1.45; }
+  .services-track { padding: 6px 5vw 8px; gap: 10px; }
+  .service-card { width: 82vw; height: clamp(330px, 50svh, 430px); padding: 18px; border-radius: 14px; }
+  .service-card-bottom h4 { font-size: clamp(26px, 7.2vw, 32px); margin-bottom: 10px; }
+  .service-card-open { margin-top: 6px; }
+  .services-progress { padding: 12px 5vw 0; }
+  .progress-label { display: none; }
   .service-detail-top { display: block; }.service-detail-top h3 { font-size: 53px; }.detail-close { margin-top: 30px; }.service-detail-intro { margin: 40px 0; }.service-detail-grid { grid-template-columns: 1fr 1fr; gap: 12px 10px; }
 
   .detail-item { height: 315px; padding: 14px; border-radius: 14px; }
