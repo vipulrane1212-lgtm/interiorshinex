@@ -28,10 +28,10 @@ const processVisuals = {
     "assets/process/process-04-handover.jpg"
   ],
   commercial: [
-    "assets/process/commercial-01-site-intelligence.jpg",
-    "assets/process/commercial-02-design-scope.jpg",
-    "assets/process/commercial-03-build-coordinate.jpg?v=4",
-    "assets/process/commercial-04-test-handover.jpg"
+    "assets/process/process-01-discovery-meeting.jpg",
+    "assets/process/process-02-design-presentation.jpg",
+    "assets/process/process-03-site-visit.jpg",
+    "assets/process/process-04-handover.jpg"
   ]
 };
 const googleProfile = {
@@ -429,10 +429,10 @@ const experienceData = {
     header: "COMMERCIAL + CIVIL / 02",
     heroTitle: "Built for<br /><i>the way business moves.</i>",
     heroDescription: "Navi Mumbai’s trusted commercial interior & Class-1 civil contractor — backed by Sneha Enterprises since 2011. Complete corporate offices, MEP systems, and fit-outs engineered for business performance.",
-    heroImage: "assets/commercial-studioasa-hd-poster.jpg",
-    heroVideo: "assets/commercial-studioasa-hd.mp4",
-    heroVideoMobile: "assets/commercial-studioasa-hd-mobile.mp4",
-    heroImageMobile: "assets/commercial-studioasa-hd-mobile-poster.jpg",
+    heroImage: "assets/commercial-montage2026-hd-poster.jpg",
+    heroVideo: "assets/commercial-montage2026-hd.mp4",
+    heroVideoMobile: "assets/commercial-montage2026-hd-mobile.mp4",
+    heroImageMobile: "assets/commercial-montage2026-hd-mobile-poster.jpg",
     introTitle: "The best workspaces<br />make work <i>flow.</i>",
     introCopy: "We create commercial environments that carry a brand, support a team and survive real use. Strategy, build and technical delivery — held under one roof.",
     servicesNote: "A single execution partner for commercial fit-outs, civil contracting and the systems behind them.",
@@ -520,7 +520,8 @@ const experienceData = {
       ["Commercial MEP and HVAC Planning for Modern Workplaces", "MEP + HVAC", "Why electrical, HVAC, fresh air, plumbing, fire safety, data and server-room planning should be resolved before interiors begin.", "8 min read", image("photo-1556761175-b413da4baf72")],
       ["Glass Partitions for Offices: Frameless, Acoustic or Demountable?", "GLASS PARTITIONS", "Compare the most useful office glass partition systems for privacy, daylight, acoustics, branding and future change.", "7 min read", image("photo-1542744173-8e7e53415bb0")],
       ["Acoustic Office Design: From Meeting Rooms to Phone Booths", "WORKPLACE ACOUSTICS", "A guide to acoustic panels, ceiling baffles, soundproof cabins and planning quieter, more focused commercial interiors.", "7 min read", image("photo-1497366754035-f200968a6e72")],
-      ["Commercial Flooring Options for Offices and Retail Spaces", "COMMERCIAL FLOORING", "Choose between carpet tile, LVP, SPC, tile, stone, epoxy and raised access flooring based on use, maintenance and performance.", "7 min read", image("photo-1497366216548-37526070297c")]
+      ["Commercial Flooring Options for Offices and Retail Spaces", "COMMERCIAL FLOORING", "Choose between carpet tile, LVP, SPC, tile, stone, epoxy and raised access flooring based on use, maintenance and performance.", "7 min read", image("photo-1497366216548-37526070297c")],
+      ["Commercial Civil Contracting: Scope, Sequence and Site Control", "CIVIL CONTRACTING", "What to expect from commercial civil execution, including demolition, masonry, plastering, waterproofing, structural repairs and facade work.", "8 min read", image("photo-1504307651254-35680f356dfd")]
     ]
   }
 };
